@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Defensa - Pilares Fundamentales de POO</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: #fff;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            border-bottom: 4px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+        
+        h2 {
+            color: #34495e;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 24px;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+        }
+        
+        h3 {
+            color: #2980b9;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        
+        h4 {
+            color: #555;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+        }
+        
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            color: #c7254e;
+        }
+        
+        pre {
+            background-color: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 20px 0;
+            font-size: 13px;
+            line-height: 1.5;
+            border-left: 4px solid #3498db;
+        }
+        
+        pre code {
+            background-color: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        .highlight {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .success {
+            background-color: #d4edda;
+            padding: 15px;
+            border-left: 4px solid #28a745;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .info {
+            background-color: #d1ecf1;
+            padding: 15px;
+            border-left: 4px solid #17a2b8;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .section {
+            page-break-inside: avoid;
+            margin-bottom: 30px;
+        }
+        
+        .example {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            border: 1px solid #dee2e6;
+        }
+        
+        .example-title {
+            font-weight: bold;
+            color: #28a745;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        .key-points {
+            background-color: #e7f3ff;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        
+        .key-points ul {
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .key-points li:before {
+            content: "✓ ";
+            color: #28a745;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        
+        .faq {
+            background-color: #fff;
+            border: 2px solid #3498db;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .faq-question {
+            font-weight: bold;
+            color: #2980b9;
+            margin-bottom: 10px;
+        }
+        
+        .faq-answer {
+            color: #555;
+            margin-left: 20px;
+        }
+        
+        .summary {
+            background-color: #f0f8ff;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 30px 0;
+            border: 2px solid #3498db;
+        }
+        
+        .summary h3 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        
+        hr {
+            border: none;
+            border-top: 2px solid #ecf0f1;
+            margin: 30px 0;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #ecf0f1;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+            }
+            
+            .section {
+                page-break-inside: avoid;
+            }
+            
+            h2 {
+                page-break-after: avoid;
+            }
+            
+            pre {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>📚 GUÍA DE DEFENSA - PILARES FUNDAMENTALES DE POO</h1>
+    <p style="font-size: 18px; font-weight: bold; color: #2c3e50; margin-bottom: 30px;">Preparación para la Defensa del Proyecto</p>
+    
+    <hr>
+    
+    <h2>🎯 LOS 4 PILARES FUNDAMENTALES DE POO</h2>
+    
+    <div class="section">
+        <h2>1️⃣ ENCAPSULAMIENTO (Encapsulation)</h2>
+        
+        <h3><strong>Definición:</strong></h3>
+        <p>Ocultar los detalles internos de implementación de una clase y exponer solo lo necesario mediante métodos públicos (getters/setters). Protege los datos y controla el acceso a ellos.</p>
+        
+        <h3>Ejemplos en el Proyecto:</h3>
+        
+        <div class="example">
+            <div class="example-title">✅ Ejemplo 1: Clase Cliente</div>
+            <pre><code>public class Cliente {
+    // Atributos PRIVADOS - encapsulados
+    private int id;
+    private String nombre;
+    private String apellido;
+    private int dni;
+    private String direccion;
+    private long telefono;
+    
+    // Acceso controlado mediante GETTERS y SETTERS públicos
+    public int getId(){
+        return id;
+    }
+    
+    public void setId(int id){
+        this.id = id;
+    }
+    
+    public String getNombre(){
+        return nombre;
+    }
+    
+    public void setNombre(String nombre){
+        this.nombre = nombre; 
+    }
+    // ... más getters y setters
+}</code></pre>
+        </div>
+        
+        <div class="highlight">
+            <strong>¿Por qué es encapsulamiento?</strong>
+            <ul>
+                <li>Los atributos son <code>private</code>, no se pueden acceder directamente desde fuera</li>
+                <li>Solo se accede mediante métodos públicos (<code>getNombre()</code>, <code>setNombre()</code>)</li>
+                <li>Protege la integridad de los datos</li>
+            </ul>
+        </div>
+        
+        <div class="example">
+            <div class="example-title">✅ Ejemplo 2: Clase Medicamento</div>
+            <pre><code>public class Medicamento {
+    // Atributos privados
+    private int id;
+    private String nombre;
+    private BigDecimal precio;  // Protegido - no se puede modificar directamente
+    private int stock;
+    
+    // Métodos públicos para acceso controlado
+    public BigDecimal getPrecio(){
+        return precio;
+    }
+    
+    public void setPrecio(BigDecimal precio){
+        this.precio = precio;
+    }
+}</code></pre>
+        </div>
+        
+        <div class="example">
+            <div class="example-title">✅ Ejemplo 3: Clase Venta - Encapsulamiento Avanzado</div>
+            <pre><code>public class Venta {
+    // Atributos privados
+    private int id;
+    private Timestamp fecha;
+    private int clienteId;
+    private BigDecimal subtotalBruto; 
+    private BigDecimal impuestoTotal;
+    private BigDecimal descuentoTotal; 
+    private BigDecimal totalFinal; 
+    private List&lt;DetalleVenta&gt; detalles = new ArrayList&lt;&gt;();
+    
+    // Método público que encapsula la lógica de agregar detalles
+    public void agregarDetalle(DetalleVenta detalles){
+        if(detalles != null){
+            this.detalles.add(detalles);
+            recalcularTotales();  // Lógica interna oculta
+        }
+    }
+    
+    // Método privado - solo se usa internamente
+    private void recalcularTotales(){
+        // Lógica de cálculo encapsulada
+    }
+}</code></pre>
+        </div>
+        
+        <div class="key-points">
+            <strong>Puntos clave para mencionar:</strong>
+            <ul>
+                <li>Todos los atributos son <code>private</code></li>
+                <li>Acceso controlado mediante métodos públicos</li>
+                <li>Lógica interna oculta (como <code>recalcularTotales()</code>)</li>
+                <li>Validaciones dentro de los setters</li>
+            </ul>
+        </div>
+    </div>
+    
+    <hr>
+    
+    <div class="section">
+        <h2>2️⃣ HERENCIA (Inheritance)</h2>
+        
+        <h3><strong>Definición:</strong></h3>
+        <p>Mecanismo que permite crear nuevas clases basadas en clases existentes, heredando sus atributos y métodos. En Java se implementa con <code>extends</code> (clases) o <code>implements</code> (interfaces).</p>
+        
+        <h3>Ejemplos en el Proyecto:</h3>
+        
+        <div class="example">
+            <div class="example-title">✅ Ejemplo 1: Implementación de Interfaces (Herencia de Contrato)</div>
+            <p><strong>Interfaz ICliente:</strong></p>
+            <pre><code>public interface ICliente {
+    public boolean insert(Cliente c) throws ErrorAccesoDatosExceptions;
+    public boolean update(Cliente c) throws ErrorAccesoDatosExceptions;
+    public boolean delete(int id) throws ErrorAccesoDatosExceptions;
+    public Cliente buscarPorId(int id) throws ErrorAccesoDatosExceptions;
+    public List&lt;Cliente&gt; listaDeClientes() throws ErrorAccesoDatosExceptions;
+}</code></pre>
+            
+            <p><strong>Clase ClienteDAO implementa ICliente:</strong></p>
+            <pre><code>public class ClienteDAO implements ICliente{
+    
+    @Override
+    public boolean insert(Cliente c) throws ErrorAccesoDatosExceptions {
+        // Implementación específica
+    }
+
+    @Override
+    public boolean update(Cliente c) throws ErrorAccesoDatosExceptions {
+        // Implementación específica
+    }
+    
+    @Override
+    public boolean delete(int id) throws ErrorAccesoDatosExceptions{
+        // Implementación específica
+    }
+    
+    @Override
+    public Cliente buscarPorId(int id) throws ErrorAccesoDatosExceptions{
+        // Implementación específica
+    }
+    
+    @Override
+    public List&lt;Cliente&gt; listaDeClientes() throws ErrorAccesoDatosExceptions{
+        // Implementación específica
+    }
+}</code></pre>
+        </div>
+        
+        <div class="highlight">
+            <strong>¿Por qué es herencia?</strong>
+            <ul>
+                <li><code>ClienteDAO</code> <strong>hereda el contrato</strong> de <code>ICliente</code></li>
+                <li>Debe implementar TODOS los métodos definidos en la interfaz</li>
+                <li>Garantiza que todas las clases DAO tengan la misma estructura</li>
+            </ul>
+        </div>
+        
+        <div class="example">
+            <div class="example-title">✅ Ejemplo 2: Patrón Similar en Otras Entidades</div>
+            <p><strong>IVenta → VentaDAO:</strong></p>
+            <pre><code>public interface IVenta {
+    public int insert(Venta v) throws ErrorAccesoDatosExceptions;
+    public Venta buscarVentaPorId(int id) throws ErrorAccesoDatosExceptions;
+    public List&lt;Venta&gt; listaDeVentas() throws ErrorAccesoDatosExceptions;
+}
+
+public class VentaDAO implements IVenta{
+    
+    @Override
+    public int insert(Venta v) throws ErrorAccesoDatosExceptions {
+        // Implementación
+    }
+    
+    @Override
+    public Venta buscarVentaPorId(int id) throws ErrorAccesoDatosExceptions{
+        // Implementación
+    }
+    
+    @Override
+    public List&lt;Venta&gt; listaDeVentas()throws ErrorAccesoDatosExceptions{
+        // Implementación
+    }
+}</code></pre>
+        </div>
+        
+        <div class="key-points">
+            <strong>Puntos clave para mencionar:</strong>
+            <ul>
+                <li>Todas las clases DAO implementan interfaces</li>
+                <li>Garantiza consistencia en el acceso a datos</li>
+                <li>Facilita el mantenimiento y extensibilidad</li>
+                <li>Permite cambiar implementaciones sin afectar el resto del código</li>
+            </ul>
+        </div>
+    </div>
+    
+    <hr>
+    
+    <div class="section">
+        <h2>3️⃣ POLIMORFISMO (Polymorphism)</h2>
+        
+        <h3><strong>Definición:</strong></h3>
+        <p>Capacidad de objetos de diferentes clases de responder al mismo mensaje de manera diferente. "Una interfaz, múltiples implementaciones".</p>
+        
+        <h3>Ejemplos en el Proyecto:</h3>
+        
+        <div class="example">
+            <div class="example-title">✅ Ejemplo 1: Polimorfismo con Interfaces</div>
+            <p><strong>Múltiples implementaciones de la misma interfaz:</strong></p>
+            <pre><code>// Todas estas clases implementan el mismo patrón de interfaz
+ICliente clienteDAO = new ClienteDAO();
+IMedicamento medicamentoDAO = new MedicamentoDAO();
+IVenta ventaDAO = new VentaDAO();
+IDetalleVenta detalleDAO = new DetalleVentaDAO();</code></pre>
+            
+            <p><strong>Aunque son clases diferentes, todas:</strong></p>
+            <ul>
+                <li>Tienen métodos <code>insert()</code>, <code>update()</code>, <code>delete()</code>, <code>buscarPorId()</code></li>
+                <li>Se pueden tratar de manera uniforme</li>
+                <li>Cada una implementa estos métodos de forma específica</li>
+            </ul>
+        </div>
+        
+        <div class="example">
+            <div class="example-title">✅ Ejemplo 2: Polimorfismo en el Controlador</div>
+            <p>En <code>ControladorVenta</code>, se pueden usar diferentes DAOs de manera polimórfica:</p>
+            <pre><code>// El controlador puede trabajar con cualquier DAO que implemente la interfaz
+private ClienteDAO clienteDAO;      // Implementa ICliente
+private MedicamentoDAO medicamentoDAO; // Implementa IMedicamento
+private VentaDAO ventaDAO;            // Implementa IVenta</code></pre>
+            <p>Todos responden a métodos similares (<code>insert()</code>, <code>buscarPorId()</code>, etc.) pero con comportamientos específicos.</p>
+        </div>
+        
+        <div class="example">
+            <div class="example-title">✅ Ejemplo 3: Polimorfismo en Métodos de Cálculo</div>
+            <p>En <code>ServiceVenta</code>, el método puede trabajar con diferentes tipos de detalles:</p>
+            <pre><code>public DetalleVenta calcularDetalleConImpuesto(DetalleVenta dv, BigDecimal porcImp){
+    if(dv == null){
+        throw new IllegalArgumentException("¡ATENCION! El detalle de venta no puede ser nulo.");
+    }
+    
+    dv.calcularSubtotal();  // Método polimórfico - cada detalle calcula su subtotal
+    BigDecimal st = dv.getSubtotal();
+    
+    BigDecimal imp = st.multiply(porcImp)
+            .setScale(ESCALA_MONETARIA, MODO_REDONDEO);
+    
+    dv.setImpuesto(imp);
+    
+    dv.calcularPrecioFinal();  // Método polimórfico
+    
+    return dv;
+}</code></pre>
+        </div>
+        
+        <div class="key-points">
+            <strong>Puntos clave para mencionar:</strong>
+            <ul>
+                <li>Múltiples clases implementan la misma interfaz</li>
+                <li>Se pueden tratar de manera uniforme</li>
+                <li>Cada implementación tiene su comportamiento específico</li>
+                <li>Facilita la extensibilidad (agregar nuevos DAOs sin cambiar el código existente)</li>
+            </ul>
+        </div>
+    </div>
+    
+    <hr>
+    
+    <div class="section">
+        <h2>4️⃣ ABSTRACCIÓN (Abstraction)</h2>
+        
+        <h3><strong>Definición:</strong></h3>
+        <p>Ocultar la complejidad y mostrar solo los aspectos esenciales. Definir qué debe hacer una clase sin especificar cómo lo hace.</p>
+        
+        <h3>Ejemplos en el Proyecto:</h3>
+        
+        <div class="example">
+            <div class="example-title">✅ Ejemplo 1: Interfaces como Abstracciones</div>
+            <p><strong>ICliente define QUÉ debe hacer, no CÓMO:</strong></p>
+            <pre><code>public interface ICliente {
+    public boolean insert(Cliente c) throws ErrorAccesoDatosExceptions;
+    public boolean update(Cliente c) throws ErrorAccesoDatosExceptions;
+    public boolean delete(int id) throws ErrorAccesoDatosExceptions;
+    public Cliente buscarPorId(int id) throws ErrorAccesoDatosExceptions;
+    public List&lt;Cliente&gt; listaDeClientes() throws ErrorAccesoDatosExceptions;
+}</code></pre>
+            
+            <div class="key-points">
+                <strong>Características:</strong>
+                <ul>
+                    <li>Define el <strong>contrato</strong> (qué métodos debe tener)</li>
+                    <li>No define la <strong>implementación</strong> (cómo se hace)</li>
+                    <li>Abstrae la complejidad del acceso a datos</li>
+                    <li>Las clases que la implementan deben proporcionar la implementación concreta</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="example">
+            <div class="example-title">✅ Ejemplo 2: Abstracción en la Capa de Servicio</div>
+            <p><code>ServiceVenta</code> abstrae la lógica de negocio:</p>
+            <pre><code>public class ServiceVenta {
+    
+    private static final BigDecimal IVA_DEFAULT = new BigDecimal("0.21");
+    private static final BigDecimal MONTO_MINIMO_DESCUENTO = new BigDecimal("10000");
+    private static final BigDecimal DESCUENTO_DEFAULT = new BigDecimal("0.10");
+    
+    // Método que abstrae el cálculo de impuestos
+    public DetalleVenta calcularDetalleConImpuesto(DetalleVenta dv, BigDecimal porcImp){
+        // Lógica compleja oculta
+    }
+    
+    // Método que abstrae la validación
+    public boolean validarDetalles(DetalleVenta detalle, Medicamento medicamento){
+        // Validaciones complejas ocultas
+    }
+}</code></pre>
+        </div>
+        
+        <div class="highlight">
+            <strong>¿Por qué es abstracción?</strong>
+            <ul>
+                <li>Oculta la complejidad de los cálculos</li>
+                <li>Expone métodos simples (<code>calcularDetalleConImpuesto()</code>)</li>
+                <li>El controlador no necesita saber cómo se calcula el IVA</li>
+                <li>Si cambia la lógica, solo se modifica el servicio</li>
+            </ul>
+        </div>
+        
+        <div class="example">
+            <div class="example-title">✅ Ejemplo 3: Abstracción en el Modelo de Datos</div>
+            <p>La clase <code>Venta</code> abstrae el concepto de una venta:</p>
+            <pre><code>public class Venta {
+    private int id;
+    private Timestamp fecha;
+    private int clienteId;
+    private BigDecimal subtotalBruto; 
+    private BigDecimal impuestoTotal;
+    private BigDecimal descuentoTotal; 
+    private BigDecimal totalFinal; 
+    private List&lt;DetalleVenta&gt; detalles = new ArrayList&lt;&gt;();
+    
+    // Método que abstrae la complejidad de agregar detalles
+    public void agregarDetalle(DetalleVenta detalles){
+        if(detalles != null){
+            this.detalles.add(detalles);
+            recalcularTotales();  // La complejidad está oculta
+        }
+    }
+}</code></pre>
+        </div>
+        
+        <div class="key-points">
+            <strong>Puntos clave para mencionar:</strong>
+            <ul>
+                <li>Las interfaces definen contratos sin implementación</li>
+                <li>La capa de servicio abstrae la lógica de negocio</li>
+                <li>Las entidades abstraen conceptos del dominio</li>
+                <li>Se oculta la complejidad, se expone simplicidad</li>
+            </ul>
+        </div>
+    </div>
+    
+    <hr>
+    
+    <div class="summary">
+        <h2>🎯 RESUMEN PARA LA DEFENSA</h2>
+        
+        <h3>Estructura de Respuesta Sugerida:</h3>
+        
+        <div class="info">
+            <h4>1. ENCAPSULAMIENTO:</h4>
+            <ul>
+                <li>"Implementamos encapsulamiento usando atributos <code>private</code> en todas nuestras entidades (Cliente, Medicamento, Venta, DetalleVenta)"</li>
+                <li>"El acceso se controla mediante getters y setters públicos"</li>
+                <li>"Ejemplo: En la clase <code>Venta</code>, los totales se recalculan automáticamente cuando se agregan detalles, pero esta lógica está encapsulada en métodos privados"</li>
+            </ul>
+        </div>
+        
+        <div class="info">
+            <h4>2. HERENCIA:</h4>
+            <ul>
+                <li>"Utilizamos herencia mediante interfaces. Todas nuestras clases DAO (ClienteDAO, VentaDAO, MedicamentoDAO) implementan interfaces (ICliente, IVenta, IMedicamento)"</li>
+                <li>"Esto garantiza que todas tengan la misma estructura y métodos"</li>
+                <li>"Ejemplo: <code>ClienteDAO implements ICliente</code> - hereda el contrato de la interfaz"</li>
+            </ul>
+        </div>
+        
+        <div class="info">
+            <h4>3. POLIMORFISMO:</h4>
+            <ul>
+                <li>"Aplicamos polimorfismo porque múltiples clases implementan las mismas interfaces pero con comportamientos específicos"</li>
+                <li>"Todas las clases DAO tienen métodos <code>insert()</code>, <code>update()</code>, <code>delete()</code>, pero cada una los implementa de forma diferente según la entidad"</li>
+                <li>"Esto permite tratar diferentes tipos de DAOs de manera uniforme"</li>
+            </ul>
+        </div>
+        
+        <div class="info">
+            <h4>4. ABSTRACCIÓN:</h4>
+            <ul>
+                <li>"Usamos abstracción en dos niveles: interfaces que definen contratos sin implementación, y la capa de servicio que abstrae la lógica de negocio"</li>
+                <li>"Ejemplo: La interfaz <code>ICliente</code> define QUÉ debe hacer un DAO de clientes, pero no CÓMO lo hace"</li>
+                <li>"El <code>ServiceVenta</code> abstrae cálculos complejos como impuestos y descuentos, exponiendo métodos simples"</li>
+            </ul>
+        </div>
+    </div>
+    
+    <hr>
+    
+    <div class="section">
+        <h2>💡 PREGUNTAS FRECUENTES Y RESPUESTAS</h2>
+        
+        <div class="faq">
+            <div class="faq-question">P: ¿Por qué usaron interfaces en lugar de clases abstractas?</div>
+            <div class="faq-answer">R: "Elegimos interfaces porque Java permite múltiple herencia de interfaces, y porque definen contratos que deben cumplirse sin proporcionar implementación. Esto nos da más flexibilidad y cumple con el principio de segregación de interfaces."</div>
+        </div>
+        
+        <div class="faq">
+            <div class="faq-question">P: ¿Dónde más aplicaron encapsulamiento?</div>
+            <div class="faq-answer">R: "Además de las entidades, también en la clase <code>ServiceVenta</code> donde las constantes como <code>IVA_DEFAULT</code> y <code>MONTO_MINIMO_DESCUENTO</code> son privadas y solo se acceden mediante getters. También en <code>Conexion</code> donde los datos de conexión son privados."</div>
+        </div>
+        
+        <div class="faq">
+            <div class="faq-question">P: ¿Cómo demuestran polimorfismo en tiempo de ejecución?</div>
+            <div class="faq-answer">R: "Aunque no usamos herencia de clases, el polimorfismo se demuestra porque podemos tener referencias de tipo interfaz que apuntan a diferentes implementaciones. Por ejemplo, <code>ICliente dao = new ClienteDAO()</code> permite cambiar la implementación sin afectar el código que usa la interfaz."</div>
+        </div>
+        
+        <div class="faq">
+            <div class="faq-question">P: ¿Qué beneficios obtuvieron con estos pilares?</div>
+            <div class="faq-answer">
+                R: 
+                <ul>
+                    <li><strong>Encapsulamiento:</strong> Protección de datos y control de acceso</li>
+                    <li><strong>Herencia:</strong> Consistencia y reutilización de código</li>
+                    <li><strong>Polimorfismo:</strong> Flexibilidad y extensibilidad</li>
+                    <li><strong>Abstracción:</strong> Reducción de complejidad y mantenibilidad</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <hr>
+    
+    <div class="success">
+        <h3>📝 NOTAS ADICIONALES</h3>
+        <ul>
+            <li>✅ Todos los pilares están aplicados de forma práctica y funcional</li>
+            <li>✅ El código sigue buenas prácticas de POO</li>
+            <li>✅ La arquitectura MVC facilita la aplicación de estos conceptos</li>
+            <li>✅ El proyecto es extensible gracias a estos pilares</li>
+        </ul>
+    </div>
+    
+    <div class="footer">
+        <p><strong>¡Éxito en tu defensa! 🎓</strong></p>
+        <p style="margin-top: 10px; font-size: 12px;">Sistema de Gestión de Ventas de Farmacia - TP POO 2025</p>
+    </div>
+    
+    <script>
+        // Instrucciones para imprimir como PDF
+        window.onload = function() {
+            console.log("Para imprimir como PDF:");
+            console.log("1. Presiona Ctrl+P (o Cmd+P en Mac)");
+            console.log("2. Selecciona 'Guardar como PDF' como destino");
+            console.log("3. Ajusta los márgenes si es necesario");
+            console.log("4. Haz clic en 'Guardar'");
+        };
+    </script>
+</body>
+</html>
+
